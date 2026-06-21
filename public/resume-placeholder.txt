@@ -1,0 +1,6 @@
+Replace this file with your real resume before final submission.
+
+Suggested steps:
+1. Delete this placeholder file.
+2. Add your resume file in the public folder.
+3. Update src/data/portfolio.js if the file name changes.
